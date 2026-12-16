@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cruelty-Free Beauty</title>
+    <style>
+      body {
+        font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS",
+          sans-serif;
+        background: radial-gradient(
+          circle at 10% 20%,
+          rgb(253, 239, 132) 0%,
+          rgb(247, 198, 169) 54.2%,
+          rgb(21, 186, 196) 100.3%
+        );
+      }
+      h1 {
+        text-align: center;
+        color: black;
+        font-size: 55px;
+        line-height: 63px;
+      }
+      strong {
+        color: #89c44b;
+      }
+      h2 {
+        text-align: center;
+        padding: 15px;
+        font-size: 18px;
+        font-weight: unset;
+        border-radius: 4px;
+        font-style: italic;
+      }
+      img {
+        display: block;
+        margin: 0 auto;
+        padding: 20px;
+        max-width: 50%;
+        border-radius: 10px;
+      }
+      p {
+        line-height: 1.5;
+        font-size: 20px;
+        margin: 20px 0 10px;
+        text-align: center;
+      }
+      em {
+        display: block;
+        margin: 0%;
+        font-size: 15px;
+        text-decoration: underline;
+        text-align: center;
+      }
+
+      button {
+        display: block;
+        margin: 20px auto;
+        background: #89c44b;
+        color: white;
+        font-size: 18px;
+        padding: 15px 20px;
+        border: none;
+        border-radius: 6px;
+        box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.3);
+        transition: all 200ms ease-in-out;
+      }
+
+      button:hover {
+        opacity: 0.9;
+        cursor: pointer;
+      }
+
+      .container {
+        max-width: 600px;
+        margin: 0 auto;
+        padding: 30px 60px;
+        background: white;
+        border-radius: 10px;
+      }
+      .components {
+        display: inline;
+        margin: 0;
+        max-width: 150px;
+      }
+
+      .learn-more {
+        color: #703eec;
+        text-decoration: none;
+        font-size: 12px;
+      }
+
+      .learn-more:hover {
+        text-decoration: underline;
+      }
+
+      .footer {
+        text-align: center;
+      }
+      .contact-details {
+        text-align: center;
+        display: block;
+        font-size: 15px;
+      }
+      .email {
+        color: #89c44b;
+        font-weight: bolder;
+      }
+      .insta {
+        color: #89c44b;
+        font-weight: bolder;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Buy <strong>Cruelty Free</strong> Makeup Products Online Today!</h1>
+      <hr />
+      <h2>A More Beautiful, Healthier You</h2>
+      <img
+        src="https://s3.amazonaws.com/shecodesio-production/uploads/files/000/008/268/original/imagem.PNG?1619807782"
+        alt="Cruelty-Free"
+      />
+      <p>
+        We believe that clean beauty should feel as good as it is healthy, which
+        is why we're on a quest to develop organic products you'll love wearing
+        everyday!
+      </p>
+
+      <a
+        href="https://coola.com/pages/about-us/"
+        target="_blank"
+        class="learn-more"
+      >
+        <em>👉 Learn more about us</em>
+      </a>
+      <br />
+      <div class="contact-details">
+        <span class="email">Email:</span> rita@crueltyfreebeauty.com
+        <span class="insta">Instagram:</span> @crueltyfreebeauty.com
+      </div>
+      <br />
+      <hr />
+      <br />
+      <img
+        class="components"
+        src="https://s3.amazonaws.com/shecodesio-production/uploads/files/000/008/273/original/circle-cropped_%283%29.png?1619809911"
+        alt="crueltyFree"
+      />
+      <img
+        class="components"
+        src="https://s3.amazonaws.com/shecodesio-production/uploads/files/000/008/272/original/circle-cropped.png?1619809753"
+        alt="vegan"
+      />
+      <img
+        class="components"
+        src="https://s3.amazonaws.com/shecodesio-production/uploads/files/000/008/270/original/circle-cropped_%282%29.png?1619809565"
+        alt="glutenFree"
+      />
+      <button>🌈 Shop now</button>
+      <p class="footer">
+        Coded by 👱‍♀️
+        <a href="https://www.linkedin.com/in/ritamoutinho1996/" target="_blank"
+          >Rita Moutinho</a
+        >
+      </p>
+    </div>
+    <script>
+      function shop() {
+        let name = prompt("Hi! 😀 What is your name?");
+        let interest = prompt(
+          "Are you interested in buying beauty products while protecting animals at the same time?"
+        );
+
+        if (interest === "yes") {
+          alert(
+            "Thank you " +
+              name +
+              ", in helping us making this world a better place! 🙏 We'll be in touch!"
+          );
+        } else {
+          alert("We hope you change your mind next time 😿");
+        }
+      }
+
+      let button = document.querySelector("button");
+      button.addEventListener("click", shop);
+    </script>
+  </body>
+</html>
